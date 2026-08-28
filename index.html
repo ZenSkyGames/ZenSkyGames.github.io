@@ -3,393 +3,182 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy and Terms of Service for Zensky Games Limited.">
-  <title>Privacy Policy &amp; Terms of Service | Zensky Games Limited</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --background: #f5f7fb;
-      --surface: #ffffff;
-      --text: #172033;
-      --muted: #5c667a;
-      --border: #dfe4ec;
-      --accent: #2557d6;
-      --accent-dark: #183e9e;
-      --shadow: 0 18px 50px rgba(27, 39, 65, 0.08);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 16px;
-      line-height: 1.75;
-    }
-
-    a {
-      color: var(--accent);
-    }
-
-    a:hover {
-      color: var(--accent-dark);
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      border-bottom: 1px solid rgba(223, 228, 236, 0.95);
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(14px);
-    }
-
-    .header-inner {
-      width: min(1120px, calc(100% - 40px));
-      min-height: 68px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      color: var(--text);
-      font-size: 17px;
-      font-weight: 750;
-      letter-spacing: -0.01em;
-      text-decoration: none;
-    }
-
-    .site-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .site-nav a {
-      padding: 8px 12px;
-      border-radius: 8px;
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 650;
-      text-decoration: none;
-    }
-
-    .site-nav a:hover,
-    .site-nav a:focus-visible {
-      background: #eef3ff;
-      color: var(--accent);
-      outline: none;
-    }
-
-    .hero {
-      padding: 72px 20px 42px;
-      background:
-        radial-gradient(circle at 15% 20%, rgba(37, 87, 214, 0.14), transparent 31%),
-        radial-gradient(circle at 85% 0%, rgba(77, 157, 255, 0.13), transparent 29%);
-      text-align: center;
-    }
-
-    .eyebrow {
-      margin: 0 0 8px;
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .hero h1 {
-      margin: 0;
-      font-size: clamp(36px, 6vw, 62px);
-      line-height: 1.08;
-      letter-spacing: -0.045em;
-    }
-
-    .hero p:last-child {
-      max-width: 620px;
-      margin: 18px auto 0;
-      color: var(--muted);
-      font-size: 18px;
-    }
-
-    main {
-      width: min(920px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 20px 0 72px;
-    }
-
-    .legal-document {
-      scroll-margin-top: 92px;
-      margin-top: 28px;
-      padding: clamp(28px, 5vw, 58px);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      background: var(--surface);
-      box-shadow: var(--shadow);
-    }
-
-    .document-heading {
-      margin-bottom: 36px;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .document-heading h2 {
-      margin: 0 0 8px;
-      font-size: clamp(30px, 5vw, 44px);
-      line-height: 1.15;
-      letter-spacing: -0.035em;
-    }
-
-    .document-heading p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .legal-document h3 {
-      margin: 38px 0 12px;
-      font-size: 22px;
-      line-height: 1.35;
-      letter-spacing: -0.015em;
-    }
-
-    .legal-document p {
-      margin: 0 0 16px;
-    }
-
-    .legal-document ul {
-      margin: 10px 0 24px;
-      padding-left: 24px;
-    }
-
-    .legal-document li {
-      margin: 8px 0;
-      padding-left: 4px;
-    }
-
-    .legal-document strong {
-      font-weight: 750;
-    }
-
-    .notice {
-      margin: 20px 0 30px;
-      padding: 18px 20px;
-      border-left: 4px solid var(--accent);
-      border-radius: 0 10px 10px 0;
-      background: #f2f6ff;
-      font-weight: 650;
-    }
-
-    .contact-block {
-      margin-top: 18px;
-      padding: 20px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: #f8fafc;
-    }
-
-    .contact-block p {
-      margin: 0;
-    }
-
-    .site-footer {
-      padding: 24px 20px 42px;
-      color: var(--muted);
-      font-size: 14px;
-      text-align: center;
-    }
-
-    @media (max-width: 640px) {
-      .header-inner {
-        width: min(100% - 24px, 1120px);
-        min-height: auto;
-        padding: 12px 0;
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 6px;
-      }
-
-      .site-nav {
-        width: 100%;
-      }
-
-      .site-nav a {
-        padding: 6px 8px;
-      }
-
-      .hero {
-        padding-top: 50px;
-      }
-
-      .legal-document {
-        border-radius: 14px;
-      }
-    }
-  </style>
+  <meta name="description" content="Zensky Games Limited is an independent game studio creating fun, accessible, and polished games for players around the world.">
+  <meta name="theme-color" content="#0878e8">
+  <meta property="og:title" content="Zensky Games Limited">
+  <meta property="og:description" content="Small Team. Big Worlds. Great Games.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zenskygames.com/">
+  <meta property="og:image" content="https://zenskygames.com/CompanyIcon.png">
+  <title>Zensky Games Limited | Small Team. Big Worlds. Great Games.</title>
+  <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header home-header">
     <div class="header-inner">
-      <a class="brand" href="#top">Zensky Games Limited</a>
-      <nav class="site-nav" aria-label="Legal documents">
-        <a href="#privacy-policy">Privacy Policy</a>
-        <a href="#terms-of-service">Terms of Service</a>
+      <a class="brand" href="/" aria-label="Zensky Games Limited home">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span>Zensky Games</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#what-we-create">What we create</a>
+        <a href="#philosophy">Philosophy</a>
+        <a class="nav-cta" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <div class="hero" id="top">
-    <p class="eyebrow">Legal</p>
-    <h1>Policies &amp; Terms</h1>
-    <p>Please review the policies and terms that apply when you use our games or services.</p>
-  </div>
-
-  <main>
-    <article class="legal-document" id="privacy-policy">
-      <header class="document-heading">
-        <h2>Privacy Policy</h2>
-        <p>Zensky Games Limited</p>
-      </header>
-
-      <p>At Zensky Games Limited ("we", "our", or "us"), we respect your privacy and are committed to protecting your personal information. This privacy policy explains how we collect, use, store, and share your information when you use our games or services. Please read this policy carefully.</p>
-
-      <h3>1. Information We Collect</h3>
-      <p>We may collect the following types of information:</p>
-      <ul>
-        <li><strong>Personal Information:</strong> When you use our games or services, we may collect information such as your username, email address, and other identifiable details.</li>
-        <li><strong>Device Information:</strong> We may collect information about your device, including device type, operating system, IP address, and other technical details.</li>
-        <li><strong>Usage Data:</strong> We collect data on your interaction with the game, such as progress, scores, and other in-game activity.</li>
-        <li><strong>Location Information:</strong> With your consent, we may collect location data to provide location-based services.</li>
-      </ul>
-
-      <h3>2. How We Use Your Information</h3>
-      <p>The information we collect is used for the following purposes:</p>
-      <ul>
-        <li>To provide and maintain our services, including bug fixing and customer support.</li>
-        <li>To analyze game data to improve user experience.</li>
-        <li>To personalize in-game content and display relevant ads.</li>
-        <li>To prevent fraud and illegal activity.</li>
-      </ul>
-
-      <h3>3. Information Sharing</h3>
-      <p>We do not share your personal information with third parties except in the following situations:</p>
-      <ul>
-        <li><strong>Legal Requirements:</strong> We may disclose your information if required by law or regulation.</li>
-        <li><strong>Third-Party Service Providers:</strong> We may share your information with trusted third-party partners (e.g., ad networks, analytics providers) to improve the game experience.</li>
-        <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or asset sale, your information may be transferred as part of the business assets.</li>
-      </ul>
-
-      <h3>4. Data Security</h3>
-      <p>We implement reasonable technical and organizational measures to protect your personal information from unauthorized access, disclosure, or alteration.</p>
-
-      <h3>5. Data Retention</h3>
-      <p>We will retain your personal information for as long as necessary to fulfill the purposes outlined in this policy or as required by law. After that, the information will be deleted or anonymized.</p>
-
-      <h3>6. Children's Privacy</h3>
-      <p>We do not knowingly collect personal information from children under the age of 13. If we discover that we have collected personal information from a child, we will take steps to delete it promptly.</p>
-
-      <h3>7. Your Rights</h3>
-      <p>You have the right to access, correct, or delete your personal information. You also have the right to opt out of personalized advertising and analytics services. To exercise these rights, please contact us at the email address below.</p>
-
-      <h3>8. Changes to This Privacy Policy</h3>
-      <p>We may update this privacy policy from time to time. If we make significant changes, we will notify you in advance.</p>
-
-      <h3>Contact Us</h3>
-      <p>If you have any questions or concerns about this privacy policy, please contact us at:</p>
-      <div class="contact-block">
-        <p><strong>Zensky Games Limited</strong></p>
-        <p>Email: <a href="mailto:dev@zenskygames.com">dev@zenskygames.com</a></p>
+  <main id="main-content">
+    <section class="image-hero" aria-labelledby="hero-title">
+      <img src="/CompanyIcon.png" alt="Zensky Games fantasy world with floating islands, colorful puzzle blocks, and a glowing portal">
+      <div class="image-hero-shade" aria-hidden="true"></div>
+      <div class="hero-message">
+        <p>Independent game studio</p>
+        <h1 id="hero-title">Small Team. Big Worlds. Great Games.</h1>
+        <a href="#about">Discover our story <span aria-hidden="true">&#8595;</span></a>
       </div>
-    </article>
+    </section>
 
-    <article class="legal-document" id="terms-of-service">
-      <header class="document-heading">
-        <h2>Terms of Service</h2>
-        <p>Zensky Games Limited</p>
-      </header>
-
-      <h3>Introduction</h3>
-      <div class="notice">
-        <p>THESE TERMS OF SERVICE CONSTITUTE A LEGAL AGREEMENT BETWEEN YOU AND THE DEVELOPER OF  Zensky Games Limited ("we," "our," or "us").</p>
-        <p>BY DOWNLOADING, INSTALLING, OR RETAINING A PRODUCT FOR MORE THAN TEN (10) DAYS, YOU AGREE TO BE BOUND BY THESE TERMS. IF YOU DO NOT AGREE WITH THESE TERMS AND CONDITIONS, YOU MAY NOT DOWNLOAD OR USE THE PRODUCT AND MUST DELETE IT IMMEDIATELY.</p>
+    <section class="intro-strip" aria-label="Welcome">
+      <div class="section-inner intro-strip-inner">
+        <p>Welcome to <strong>Zensky Games Limited</strong>, where simple ideas grow into unforgettable play.</p>
+        <span aria-hidden="true">&#10022;</span>
       </div>
+    </section>
 
-      <h3>1. License</h3>
-      <ul>
-        <li>You acknowledge that you have only a non-exclusive and limited right to use the object code version of the Products for non-commercial purposes within the validity period of the agreement.</li>
-        <li>You may make a single copy of the Products in object code form for archival or backup purposes.</li>
-        <li>You must include all Notices on all copies of the Products.</li>
-        <li>You may not reverse engineer, decompile, or disassemble the Products or attempt to gain access to the source code, except as expressly permitted by applicable law.</li>
-        <li>You may not assign or transfer the Products or any rights or obligations under these Terms without prior written consent from the developer.</li>
-        <li>Your rights under these Terms will automatically terminate if you breach any material obligations. Upon termination, you must destroy all copies of the Products immediately.</li>
-        <li>All rights not expressly granted are reserved.</li>
-      </ul>
-
-      <h3>2. Infringement Indemnity</h3>
-      <p>The developer, its affiliates, subsidiaries, or licensors shall not be liable for any claims arising from:</p>
-      <ul>
-        <li>Willful or negligent acts by anyone other than the Products provider.</li>
-        <li>The combination, operation, or use of the Products with any equipment, devices, or software not provided by the developer.</li>
-        <li>Changes or modifications to the Product.</li>
-      </ul>
-      <p>To the fullest extent permitted by law, this section states the entire liability of the developer, its affiliates, subsidiaries, and licensors, as well as your sole remedy for any infringement claims.</p>
-
-      <h3>3. Limited Warranty</h3>
-      <p>The developer does not represent or warrant that the Products will operate uninterrupted or error-free, especially in the following cases:</p>
-      <ul>
-        <li>Unauthorized modification or changes to the Products.</li>
-        <li>Accidents, negligence, misuse, or abuse.</li>
-        <li>Exposure to environmental, power, or operating conditions outside the specifications provided by the developer.</li>
-      </ul>
-
-      <h3>4. Disclaimer and Limitation of Liability</h3>
-      <p>Except as expressly set forth in these Terms:</p>
-      <ul>
-        <li>The developer, its affiliates, subsidiaries, or licensors make no other warranties, express or implied, including warranties of merchantability and fitness for a particular purpose.</li>
-        <li>Any implied warranties imposed by law are limited to those contained in these Terms, and to the extent permitted by law, the developer disclaims all other warranties.</li>
-      </ul>
-
-      <h3>5. User Judgment</h3>
-      <ul>
-        <li>Some functions of the Products may cause certain programs, functions, or files to be stopped, deleted, or uninstalled.</li>
-        <li>Before using the Products, you should carefully read the instructions to determine whether they are suitable for your purposes, needs, and safety requirements.</li>
-        <li>Once you install the Product and/or perform any operation, you take full responsibility for its use.</li>
-        <li>We provide a <a href="#privacy-policy">Privacy Policy</a> as an integral part of this agreement, which you must read and agree to before installing and using the Product.</li>
-      </ul>
-
-      <h3>6. Copyright Policy</h3>
-      <p>No end user may use the Products to infringe the intellectual property rights of others, including but not limited to patents, trademarks, trade secrets, copyrights, and other proprietary rights.</p>
-      <p>If you are a copyright owner or an authorized representative and believe that any content infringes on your copyright, you may file a notice under the Digital Millennium Copyright Act (DMCA) by providing us with:</p>
-      <ul>
-        <li>A physical or electronic signature of a person authorized to act on behalf of the owner or agent of the allegedly infringing exclusive right.</li>
-        <li>Identification of the copyrighted work that you claim has been infringed.</li>
-      </ul>
-
-      <h3>7. Disclaimer</h3>
-      <p>This product is "not suitable for teenagers" as some advertisements may contain broad or inappropriate content.</p>
-
-      <h3>8.Contact Us</h3>
-      <p>If you have any questions or concerns about this privacy policy, please contact us at:</p>
-      <div class="contact-block">
-        <p><strong>Zensky Games Limited</strong></p>
-        <p>Email: <a href="mailto:dev@zenskygames.com">dev@zenskygames.com</a></p>
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="section-inner about-grid">
+        <div>
+          <p class="section-label">01 / About us</p>
+          <h2 id="about-title">Simple ideas.<br><span>Unforgettable play.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead-copy">We are a passionate team of developers, designers, artists, and game lovers brought together by one goal: to create games that are easy to enjoy and hard to put down.</p>
+          <p>From relaxing puzzle experiences to fresh casual concepts, we explore playful ideas and transform them into high-quality games for mobile devices and other platforms.</p>
+          <p>Every game we create is made with care, creativity, and respect for our players.</p>
+          <div class="about-note">
+            <span aria-hidden="true">&#9829;</span>
+            <p><strong>Made with care</strong><br>For players everywhere.</p>
+          </div>
+        </div>
       </div>
-    </article>
+    </section>
+
+    <section class="section creations-section" id="what-we-create" aria-labelledby="creations-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">02 / What we create</p>
+            <h2 id="creations-title">Built for moments<br><span>worth playing.</span></h2>
+          </div>
+          <p>Thoughtful mechanics, satisfying feedback, and a little spark of surprise in every experience.</p>
+        </div>
+
+        <div class="creation-grid">
+          <article class="creation-card card-purple">
+            <div class="card-number">01</div>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><rect x="18" y="6" width="28" height="52" rx="6"/><path d="M27 12h10M29 51h6"/></svg>
+            </div>
+            <h3>Mobile Games</h3>
+            <p>Simple, engaging, and accessible experiences designed for quick sessions, relaxing moments, and lasting enjoyment.</p>
+          </article>
+
+          <article class="creation-card card-mint">
+            <div class="card-number">02</div>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path d="M10 18h14V8h16v10h14v16H44v18H28V42H10z"/><path d="M18 26h8M22 22v8M43 27h.1M49 33h.1"/></svg>
+            </div>
+            <h3>Puzzle &amp; Casual</h3>
+            <p>Clear mechanics, satisfying challenges, and rewarding progression that players of all ages can enjoy.</p>
+          </article>
+
+          <article class="creation-card card-yellow">
+            <div class="card-number">03</div>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path d="M22 42h20M25 49h14M32 6a18 18 0 0 0-11 32c3 2 4 4 4 4h14s1-2 4-4A18 18 0 0 0 32 6z"/><path d="M32 14v6M18 22l5 3M46 22l-5 3"/></svg>
+            </div>
+            <h3>New Ideas &amp; Prototypes</h3>
+            <p>We continuously experiment with new gameplay mechanics, visual styles, and interactive experiences.</p>
+          </article>
+
+          <article class="creation-card card-blue">
+            <div class="card-number">04</div>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path d="M48 23A18 18 0 1 0 49 39"/><path d="M48 12v11H37M16 52V41h11"/></svg>
+            </div>
+            <h3>Updates &amp; Player Support</h3>
+            <p>We value player feedback and keep improving our games through updates, optimization, and new content.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="philosophy-section" id="philosophy" aria-labelledby="philosophy-title">
+      <div class="philosophy-glow" aria-hidden="true"></div>
+      <div class="section-inner philosophy-inner">
+        <p class="section-label section-label-light">03 / Our philosophy</p>
+        <div class="philosophy-headline">
+          <h2 id="philosophy-title">Fun always<br><em>comes first.</em></h2>
+          <p>We focus on intuitive gameplay, polished details, and meaningful player experiences. No unnecessary complexity&mdash;just enjoyable games made with care.</p>
+        </div>
+        <ol class="principles">
+          <li><span>01</span><strong>Create games we would love to play.</strong></li>
+          <li><span>02</span><strong>Make every interaction feel satisfying.</strong></li>
+          <li><span>03</span><strong>Listen carefully to our players.</strong></li>
+          <li><span>04</span><strong>Keep learning, improving, and experimenting.</strong></li>
+          <li><span>05</span><strong>Bring a little more fun into everyday life.</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-inner">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <p class="section-label">04 / Contact us</p>
+            <h2 id="contact-title">Have something<br>in mind? <span>Let&rsquo;s talk.</span></h2>
+            <p>Have a question, business proposal, or feedback about one of our games? We would love to hear from you.</p>
+            <a class="email-link" href="mailto:dev@zenskygames.com">
+              <span>dev@zenskygames.com</span><i aria-hidden="true">&#8599;</i>
+            </a>
+            <p class="response-time"><span></span> We usually respond within two business days.</p>
+          </div>
+          <div class="contact-graphic" aria-hidden="true">
+            <div class="mail-card"><div class="mail-flap"></div><span>&#9829;</span></div>
+            <span class="contact-star star-a">&#10022;</span>
+            <span class="contact-star star-b">+</span>
+            <span class="contact-star star-c">&#9670;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-adventure" aria-labelledby="adventure-title">
+      <div class="section-inner adventure-inner">
+        <p class="section-label">What&rsquo;s next?</p>
+        <h2 id="adventure-title">The next adventure is<br><span>already taking shape.</span></h2>
+        <p>Behind the scenes, new ideas are constantly growing into new games. Stay connected for upcoming releases, updates, and announcements.</p>
+        <p class="sign-off">Thank you for your support and for being part of our story. <span aria-hidden="true">&#9829;</span><br><strong>&mdash; The Zensky Games Limited Team</strong></p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    &copy; Zensky Games Limited. All rights reserved.
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="/">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span>Zensky Games</span>
+      </a>
+      <p>&copy; 2026 Zensky Games Limited. All rights reserved.</p>
+      <nav aria-label="Legal navigation">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms-of-service/">Terms of Service</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
