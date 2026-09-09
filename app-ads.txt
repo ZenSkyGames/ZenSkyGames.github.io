@@ -219,3 +219,4 @@ pubmatic.com, 165438, RESELLER, 5d62403b186f2ace
 pubmatic.com, 161151, RESELLER, 5d62403b186f2ace
 taurusx.com, 70097, RESELLER
 spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
+facebook.com, 1047407941433324, DIRECT, c3e20eee3f780d68
